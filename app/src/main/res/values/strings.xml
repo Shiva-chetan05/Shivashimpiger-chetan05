@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Northstar Login</string>
+    <string name="logo_letter">N</string>
+    <string name="welcome_title">Welcome back</string>
+    <string name="welcome_subtitle">Sign in to continue to your account</string>
+    <string name="email_label">Email address</string>
+    <string name="email_hint">you@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="show_password">Show password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login_button">Sign in</string>
+    <string name="no_account">New here?</string>
+    <string name="create_account">Create an account</string>
+    <string name="invalid_email">Enter a valid email address</string>
+    <string name="invalid_password">Password must be at least 8 characters</string>
+    <string name="fix_form_message">Check the highlighted field and try again.</string>
+    <string name="backend_required_message">Form looks good. Connect an authentication service to sign in.</string>
+    <string name="forgot_password_message">Password recovery needs to be connected to an authentication service.</string>
+    <string name="create_account_message">Account creation needs to be connected to an authentication service.</string>
+</resources>
